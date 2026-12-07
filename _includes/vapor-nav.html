@@ -1,0 +1,71 @@
+<nav class="sitenav" aria-label="Site">
+  <a class="nav-brand" href="/" aria-label="Ares9323"><img src="/assets/img/Ares9323.svg" alt="Ares9323"></a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
+    <span class="nav-bars" aria-hidden="true"></span>
+    <span class="nav-label">Menu</span>
+  </button>
+  <ul class="nav-menu" id="nav-menu">
+    <li class="nav-item nav-home"><a class="nav-top" href="/"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a></li>
+    {% include nav-section.html cat="unreal" label="Unreal" all="All Unreal plugins" items=site.data.unreal %}
+    {% include nav-section.html cat="blender" label="Blender" all="All Blender add-ons" items=site.data.blender %}
+    {% include nav-section.html cat="apps" label="Apps" all="All apps" items=site.data.apps %}
+    {% include nav-section.html cat="dnd" label="D&amp;D" all="All D&amp;D projects" items=site.data.dnd %}
+    {% include nav-section.html cat="bar" label="Bar" all="All cocktails" items=site.data.bar %}
+    <li class="nav-item"><a class="nav-top" href="/games/"{% if page.url contains '/games/' %} aria-current="page"{% endif %}>Games &amp; Awards</a></li>
+    <li class="nav-item"><a class="nav-top" href="/#curriculum">CV</a></li>
+  </ul>
+</nav>
+<script>
+(function () {
+  var nav = document.currentScript.previousElementSibling;
+  var toggle = nav.querySelector('.nav-toggle');
+  var items = nav.querySelectorAll('.nav-item.has-panel');
+  var wide = window.matchMedia('(min-width: 900px)');
+  var closeTimer = null, lastPointer = 'mouse';
+
+  function setItem(item, open) {
+    item.classList.toggle('open', open);
+    item.querySelector('.nav-expand').setAttribute('aria-expanded', open);
+  }
+  function closeAll(except) { items.forEach(function (i) { if (i !== except) setItem(i, false); }); }
+  function setMenu(open) { nav.classList.toggle('open', open); toggle.setAttribute('aria-expanded', open); if (!open) closeAll(); }
+
+  // phone: the Menu button opens the list, the arrows open one section at a time
+  toggle.addEventListener('click', function () { setMenu(!nav.classList.contains('open')); });
+
+  items.forEach(function (item) {
+    item.querySelector('.nav-expand').addEventListener('click', function () {
+      var open = !item.classList.contains('open');
+      closeAll(item); setItem(item, open);
+    });
+    // desktop: the panel opens on hover and on keyboard focus, and closes a moment after the pointer leaves
+    item.addEventListener('mouseenter', function () {
+      if (!wide.matches || lastPointer === 'touch') return;
+      clearTimeout(closeTimer); closeAll(item); setItem(item, true);
+    });
+    item.addEventListener('mouseleave', function () {
+      if (!wide.matches || lastPointer === 'touch') return;
+      closeTimer = setTimeout(function () { setItem(item, false); }, 250);
+    });
+    item.addEventListener('focusin', function () { if (wide.matches) { closeAll(item); setItem(item, true); } });
+    item.addEventListener('focusout', function (e) { if (wide.matches && !item.contains(e.relatedTarget)) setItem(item, false); });
+    // desktop with touch: the first tap on a section opens its panel, the second follows the link
+    item.querySelector('.nav-top').addEventListener('click', function (e) {
+      if (wide.matches && lastPointer === 'touch' && !item.classList.contains('open')) {
+        e.preventDefault(); closeAll(item); setItem(item, true);
+      }
+    });
+  });
+
+  document.addEventListener('pointerdown', function (e) { lastPointer = e.pointerType; }, true);
+  document.addEventListener('click', function (e) { if (!nav.contains(e.target)) setMenu(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setMenu(false); });
+  nav.addEventListener('click', function (e) { if (e.target.closest('.nav-panel a, .nav-top[href^="/#"]')) setMenu(false); });
+  wide.addEventListener('change', function () { setMenu(false); });
+
+  // desktop: the bar is see-through over the hero and solid once the page scrolls
+  function onScroll() { nav.classList.toggle('scrolled', window.scrollY > 20); }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+})();
+</script>

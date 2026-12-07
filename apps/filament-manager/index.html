@@ -1,0 +1,54 @@
+---
+layout: vapor
+theme: apps
+title: "Filament Manager"
+hero_title: "Filament Manager"
+hero_sub: "Track and manage your 3D printing filament spools."
+crumbs:
+  - name: "Home"
+    url: "/"
+  - name: "Apps"
+    url: "/apps/"
+  - name: "Filament Manager"
+redirect_from: ["/filament-manager/", "/filament-manager/index.html", "/apps/filament-manager/docs/"]
+---
+
+<article class="doc">
+<h2>About</h2>
+<p>
+    Filament Manager is an Android app to keep track of your 3D printing
+    filaments: remaining weight, spools, usage logs, costs and more.
+    Your data can optionally be synced to your own Google account
+    (Google Sheets and Google Drive), so it stays under your control.
+</p>
+
+<h2>Features</h2>
+<ul>
+    <li>Catalog your filament spools with brand, material, color and cost</li>
+    <li>Log usage and track remaining weight</li>
+    <li>QR / barcode scanning for quick spool identification</li>
+    <li>Optional sync to your own Google Sheets and Drive</li>
+    <li>Works fully offline, without an account</li>
+</ul>
+
+<p>
+    <a class="cta" href="https://play.google.com/store/apps/details?id=com.ares9323.filamentmanager" target="_blank" rel="noopener">Get it on Google Play</a>
+</p>
+
+{% include support.html app="Filament Manager" %}
+
+<p><a href="/apps/filament-manager/changelog/">Changelog</a></p>
+
+<h2>Privacy</h2>
+<p>
+    Filament Manager only accesses files it creates in your Google Drive
+    and the spreadsheet it manages for you. Read the full
+    <a href="/apps/filament-manager/privacy/">Privacy Policy</a>.
+</p>
+
+<h2>Contact</h2>
+<p>
+    Questions or feedback? Email
+    <a href="mailto:{{ site.support_email }}">{{ site.support_email }}</a>.
+</p>
+</article>

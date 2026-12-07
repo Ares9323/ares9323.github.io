@@ -1,0 +1,96 @@
+- slug: filament-manager
+  name: "Filament Manager"
+  desc: "Track and manage your 3D printing filament spools."
+  icon: /apps/filament-manager/icon.png
+  platform: android
+- slug: cash365
+  name: "Cash365"
+  desc: "Personal expense tracking, synced to your own Google account."
+  icon: /assets/vapor/icons/cash365.png
+  platform: android
+- slug: burraco
+  name: "Burraco Counter"
+  desc: "Score counter for the card game Burraco, fully offline."
+  icon: /apps/burraco/icon.png
+  platform: android
+  coming_soon: true
+- slug: chromimic
+  name: "Chromimic"
+  icon: /assets/vapor/icons/chromimic.webp
+  desc: "An online party game of nerve, memory and misdirection."
+  platform: multi
+  coming_soon: true
+  hidden: true # listed under Games & Awards, Coming soon (its pages stay for the Play privacy link)
+# Windows software has no product pages yet (no_pages): rows show only the store or GitHub buttons.
+- slug: arestoys
+  name: "AresToys"
+  desc: "Windows productivity suite: clipboard history, screenshot capture and upload, and a keyboard launcher in one Fluent UI, plus AI background removal, raster-to-SVG tracing and QR tools."
+  icon: /assets/vapor/icons/arestoys.webp
+  github: https://github.com/Ares9323/AresToys
+  releases: https://github.com/Ares9323/AresToys/releases
+  platform: windows
+  no_docs: true   # only a changelog page, no docs page
+  privacy: false
+- slug: LaserAres
+  name: "LaserAres"
+  keep_name: true
+  desc: "A laser engraving and cutting app for GRBL diode lasers, with dockable panels and touch support."
+  icon: /assets/vapor/icons/laserares.webp
+  platform: windows
+  no_pages: true
+  coming_soon: true
+- slug: rehoarder
+  name: "ReHoarder"
+  keep_name: true
+  desc: "Open-source desktop manager for your Unreal Engine asset library across FAB, Epic Vault and the legacy Marketplace."
+  icon: /assets/vapor/icons/rehoarder.webp
+  github: https://github.com/AMP-ita/ReHoarder
+  releases: https://github.com/AMP-ita/ReHoarder/releases
+  platform: windows
+  no_docs: true   # only a changelog page, no docs page
+  privacy: false
+- slug: cascade-launcher
+  name: "Cascade Launcher"
+  desc: "An Android launcher."
+  icon: /assets/vapor/icons/cascade-launcher.webp
+  platform: android
+  no_pages: true
+  coming_soon: true
+- slug: ares-explorer-utilities
+  name: "Ares Explorer Utilities"
+  desc: "Utilities for Windows Explorer."
+  icon: /assets/vapor/icons/explorer-utilities.webp
+  platform: windows
+  no_pages: true
+  coming_soon: true
+- slug: RemoteBrick
+  name: "RemoteBrick"
+  desc: "A remote control app over Bluetooth, for Windows and Android."
+  icon: /assets/vapor/icons/remotebrick.webp
+  platform: multi
+  no_pages: true
+  coming_soon: true
+- slug: EchoLocal
+  name: "EchoLocal"
+  keep_name: true
+  desc: "Free, open-source voice cloning in 23 languages, with on-the-fly translation and speech to text. Everything runs on your computer, for Windows and macOS."
+  icon: /assets/vapor/icons/echolocal.svg
+  github: https://github.com/Ares9323/echolocal
+  platform: multi
+  no_pages: true
+- slug: OnTrail
+  name: "OnTrail"
+  keep_name: true
+  desc: "A hiking app that shows trails on the map."
+  icon: /assets/vapor/icons/ontrail.webp
+  platform: android
+  no_pages: true
+  coming_soon: true
+- slug: GitAMP
+  name: "GitAMP"
+  keep_name: true
+  desc: "A desktop Git client for Windows and Linux."
+  icon: /assets/vapor/icons/gitamp.webp
+  platform: multi
+  no_pages: true
+  coming_soon: true

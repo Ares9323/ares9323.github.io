@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" data-theme="{{ page.theme | default: 'main' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title and page.title != site.title %}{{ page.title }} | {% endif %}Ares9323</title>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anta&display=swap">
+  <link rel="stylesheet" href="/assets/vapor/vapor.css?v={{ site.time | date: "%s" }}">
+  <link rel="stylesheet" href="/assets/vapor/site.css?v={{ site.time | date: "%s" }}">
+</head>
+<body>
+  {% include vapor-nav.html %}
+  <header class="hero">
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <h1 class="hero-title">Ares9323</h1>
+    <p class="hero-sub">{% if page.hero_title and page.hero_title != 'Ares9323' %}{{ page.hero_title }}{% else %}{{ page.hero_sub }}{% endif %}</p>
+  </header>
+
+  <main class="content">
+    {% if page.crumbs %}{% include crumbs.html %}{% endif %}
+    {{ content }}
+  </main>
+
+  {% include vapor-footer.html %}
+
+  <script src="/assets/vapor/zodiac.js?v={{ site.time | date: "%s" }}"></script>
+  <script src="/assets/vapor/logos.js?v={{ site.time | date: "%s" }}"></script>
+  <script src="/assets/vapor/themes.js?v={{ site.time | date: "%s" }}"></script>
+  <script src="/assets/vapor/main.js?v={{ site.time | date: "%s" }}"></script>
+  <script>document.querySelectorAll('[data-year]').forEach(function (e) { e.textContent = new Date().getFullYear(); });</script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+- slug: AdvancedActorTransform
+  name: AdvancedActorTransform
+  desc: "Animate a large number of actors in a few clicks."
+  icon: /unreal/AdvancedActorTransform/icon.png
+  fab: https://www.fab.com/listings/f170f0d0-8aa3-4de7-ae93-e8f060ef7003
+  fab_label: "Free on FAB"
+  kind: asset_pack
+- slug: AdvancedEditorUtilities
+  name: AdvancedEditorUtilities
+  desc: "Editor utilities to improve your daily workflow."
+  icon: /unreal/AdvancedEditorUtilities/icon.png
+  fab: https://www.fab.com/listings/ee6ed5e0-75ae-4390-81a4-e983776eb0e7
+  fab_label: "Buy on FAB"
+- slug: AdvancedRestartEditor
+  name: AdvancedRestartEditor
+  desc: "Utility to restart the Unreal Editor with a click or with a shortcut."
+  icon: /unreal/AdvancedRestartEditor/icon.png
+  fab: https://www.fab.com/listings/2c59b825-08fc-45bb-94cb-3413bb7ba8af
+  fab_label: "Free on FAB"
+- slug: AresDialogs
+  name: AresDialogs
+  desc: "A visual dialog editor and runtime system with branching conversations and GameplayTag conditions. Part of the Ares RPG Suite."
+  icon: /assets/vapor/icons/aresdialogs.webp
+  coming_soon: true
+- slug: AresGraphManager
+  name: AresGraphManager
+  desc: "Angled wire routing for Unreal Engine graph editors, auto-connect, bypass, graph cleanup and a customizable theme."
+  icon: /unreal/AresGraphManager/icon.png
+  coming_soon: true
+  # fab: https://www.fab.com/listings/e7d9e12b-dcc0-426e-b409-718df206ac2a (add back at release)
+- slug: AresQuests
+  name: AresQuests
+  desc: "A visual quest editor and runtime system with branching objectives, chapters and GameplayTag conditions. Part of the Ares RPG Suite."
+  icon: /assets/vapor/icons/aresquests.webp
+  coming_soon: true
+- slug: ComponentSorter
+  name: ComponentSorter
+  desc: "Automatic hierarchical sorting of actor components."
+  icon: /unreal/ComponentSorter/icon.png
+  fab: https://www.fab.com/listings/bd2419db-ebae-488b-b241-5eadd8b2f1b1
+  fab_label: "Buy on FAB"
+- slug: ExposedCameraShakes
+  name: ExposedCameraShakes
+  desc: "Change the values of your camera shakes at runtime in a few steps without the need of C++."
+  icon: /unreal/ExposedCameraShakes/icon.png
+  fab: https://www.fab.com/listings/69664d4f-7163-4768-82cf-48b86d9fa859
+  fab_label: "Buy on FAB"
+- slug: LevelBookmarks
+  name: LevelBookmarks
+  desc: "Quick toolbar dropdown to jump to your favorite levels."
+  icon: /unreal/LevelBookmarks/icon.png
+  fab: https://www.fab.com/listings/8427a449-06f0-4c8a-8c1e-dced8dd56f2c
+  fab_label: "Free on FAB"
+- slug: RomanMosaicTexturePack
+  name: RomanMosaicTexturePack
+  kind: asset_pack
+  desc: "Roman mosaic tile textures, photo-scanned from Italian churches."
+  icon: /unreal/RomanMosaicTexturePack/icon.png
+  fab: https://www.fab.com/listings/df9b0949-537d-479e-977b-716fbedc4302
+  fab_label: "Buy on FAB"
+- slug: SDL_EnhancedInput
+  name: SDL_EnhancedInput
+  desc: "Bridges SDL3 gamepad and joystick input into Enhanced Input: DualSense adaptive triggers, motion sensors, racing wheels and more."
+  icon: /unreal/SDL_EnhancedInput/icon.png
+  fab: https://www.fab.com/listings/6b997f0e-14eb-4068-80fb-b412e08b1495
+  fab_label: "Buy on FAB"
+- slug: SolidCharts
+  name: SolidCharts
+  desc: "Charts for Unreal Engine."
+  icon: /unreal/SolidCharts/icon.png
+  coming_soon: true
+- slug: SpoutMedia
+  name: SpoutMedia
+  desc: "Spout2 Media Sources and Media Outputs built on the native Media framework."
+  icon: /unreal/SpoutMedia/icon.png
+  fab: https://www.fab.com/listings/db53002f-f4db-491e-b14c-eab9ef0d7ac3
+  fab_label: "Buy on FAB"
+- slug: TonemapperSwapper
+  name: TonemapperSwapper
+  desc: "Tonemapper replacement with support for the AgX and GT algorithms."
+  icon: /unreal/TonemapperSwapper/icon.png
+  fab: https://www.fab.com/listings/aa0e0734-8877-47d6-9ab7-5d0f719467a2
+  fab_label: "Buy on FAB"
+- slug: UniversalAchievements
+  name: UniversalAchievements
+  icon: /assets/vapor/icons/universal-achievements.webp
+  desc: "One achievement API for Steam, Epic Online Services and Google Play."
+  coming_soon: true
+- slug: UniversalCloudSaves
+  name: UniversalCloudSaves
+  icon: /assets/vapor/icons/universal-cloud-saves.webp
+  desc: "Keeps your save game slots in each store's cloud: Google Play Saved Games, Steam and Epic."
+  coming_soon: true
+- slug: ViewportActorWidgets
+  name: ViewportActorWidgets
+  desc: "Pin interactive UMG widgets to your actors directly in the editor viewport."
+  icon: /unreal/ViewportActorWidgets/icon.png
+  fab: https://www.fab.com/listings/bdcc831b-28ce-47b0-8b23-79941a080c2d
+  fab_label: "Buy on FAB"
+- slug: WidgetDesignerUtilities
+  name: WidgetDesignerUtilities
+  desc: "Color-coding, batch rename, binding warnings and widget extraction tools for UMG."
+  icon: /unreal/WidgetDesignerUtilities/icon.png
+  fab: https://www.fab.com/listings/f2c89fbf-cf4e-4cac-99b5-709f29920d2d
+  fab_label: "Buy on FAB"
+- slug: companion-unreal-remote-control
+  name: "Companion: Unreal Remote Control"
+  kind: companion
+  icon: /assets/vapor/icons/companion.webp
+  desc: "Free Bitfocus Companion module that drives the Unreal Editor through the Remote Control API: every exposed function and property becomes a button action, with live feedbacks."
+  github: https://github.com/Ares9323/companion-module-unreal-remote-control
+  no_pages: true

@@ -1,0 +1,187 @@
+:root {
+  --bg: #1d1b24;
+  --text: #d9d4ea;
+  --muted: #9a92b8;
+  --cyan: #5ff6ec;
+  --pink: #ff4fd8;
+  --sun: #ffb35c;
+  --neon: 255 47 208;
+  --neon2: 255 80 225;
+  --title: #180530;
+  --accent: #ff4fd8;
+  --accent2: #5ff6ec;
+}
+
+* { box-sizing: border-box; }
+
+html, body { margin: 0; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  font: 17px/1.7 ui-monospace, "Cascadia Mono", Consolas, "Courier New", monospace;
+}
+
+/* Header: full width canvas scene */
+.hero {
+  position: sticky;      /* the sky stays docked; the road below the horizon fades with the scroll */
+  top: 0;
+  z-index: 4;
+  height: clamp(420px, 78vh, 900px);
+  overflow: hidden;
+  pointer-events: none;
+  --road: 1;
+}
+
+#scene {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* name on the sun; main.js moves it with the sun's parallax */
+.hero-title {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  z-index: 1;
+  margin: 0;
+  white-space: nowrap;
+  font-family: "Anta", ui-monospace, monospace;
+  font-size: clamp(2.4rem, 10vw, 6.5rem);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--title);
+  /* fuchsia neon outline, faded in by main.js (--glow 0..1) as the page scrolls */
+  --glow: 0;
+  text-shadow:
+    0 0 2px rgb(var(--neon2) / var(--glow)),
+    0 0 6px rgb(var(--neon) / var(--glow)),
+    0 0 16px rgb(var(--neon) / calc(var(--glow) * .85)),
+    0 0 36px rgb(var(--neon) / calc(var(--glow) * .55));
+  filter: drop-shadow(0 0 16px rgb(var(--neon) / .35));
+  will-change: transform;
+}
+
+/* subtitle on the road, faded in by main.js (--show 0..1) as the page scrolls */
+.hero-sub {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  z-index: 2;
+  width: min(92vw, 20em);
+  margin: 0;
+  text-align: center;
+  font-family: "Anta", ui-monospace, monospace;
+  font-size: clamp(1.5rem, 6vw, 2.8rem);
+  line-height: 1.15;
+  letter-spacing: .04em;
+  color: #fff;
+  --show: 1;
+  opacity: var(--show);
+  text-shadow: 0 0 3px rgba(24, 5, 48, .9), 0 0 14px rgba(24, 5, 48, .8), 0 0 22px rgba(255, 255, 255, .25);
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+@media (max-width: 700px) {
+  .hero-sub { width: 9em; font-size: clamp(1.4rem, 7.5vw, 2.4rem); }  /* stacked on three lines */
+}
+
+/* neon gradient title */
+.neon {
+  font-weight: 700;
+  letter-spacing: .06em;
+  background: linear-gradient(180deg, var(--sun), var(--accent));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: none;
+  filter: drop-shadow(0 0 12px rgb(var(--neon) / .45));
+}
+
+.site-title {
+  text-transform: none;
+  margin: 0 0 .25rem;
+  font-size: clamp(2rem, 6vw, 3.4rem);
+  line-height: 1.2;
+}
+
+/* soft fade from the grid into the page */
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 16%;
+  background: linear-gradient(transparent, var(--bg));
+  opacity: var(--road);
+  pointer-events: none;
+}
+
+/* Content */
+.content {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 4rem;
+}
+
+.lead { color: var(--muted); margin-top: 0; }
+
+h2 {
+  margin: 2.5rem 0 .5rem;
+  font-size: 1.15rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--accent2);
+  text-shadow: 0 0 10px rgb(var(--neon) / .35);
+}
+
+a { color: var(--accent); }
+a:hover { text-shadow: 0 0 8px var(--accent); }
+
+.footer {
+  margin-top: auto;
+  text-align: center;
+  padding: 2rem 1rem;
+  color: var(--muted);
+  font-size: .85rem;
+  border-top: 1px solid rgb(var(--neon) / .25);
+}
+
+/* theme switch, top right over the header */
+.theme-switch {
+  position: fixed;
+  top: .8rem;
+  right: .8rem;
+  z-index: 6;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  max-width: 90vw;
+  gap: .3rem;
+}
+.theme-switch button {
+  font: .8rem/1 ui-monospace, "Cascadia Mono", Consolas, monospace;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: #fff;
+  background: rgba(8, 6, 24, .55);
+  border: 1px solid rgb(var(--neon) / .5);
+  border-radius: 4px;
+  padding: .45rem .7rem;
+  cursor: pointer;
+}
+.theme-switch button:hover { box-shadow: 0 0 10px rgb(var(--neon) / .6); }
+.theme-switch button[aria-pressed="true"] { background: rgb(var(--neon) / .35); border-color: rgb(var(--neon)); }
+
+/* phones: the theme buttons share one thin row so the collapsed header can stay narrow */
+@media (max-width: 700px) {
+  .theme-switch { top: .45rem; right: .45rem; gap: .2rem; flex-wrap: nowrap; max-width: 98vw; }
+  .theme-switch button { font-size: .62rem; padding: .35rem .4rem; letter-spacing: .03em; }
+}

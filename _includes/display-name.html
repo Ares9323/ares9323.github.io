@@ -1,0 +1,33 @@
+{%- comment -%}
+Product name with spaces: WidgetDesignerUtilities becomes "Widget Designer Utilities", SDL_EnhancedInput becomes "SDL Enhanced Input".
+A space goes before a capital that follows a lowercase letter, or that ends an acronym (before a capital followed by lowercase). Names that already have spaces are left alone.
+Param: name. Output: the text.
+{%- endcomment -%}
+{%- assign dn_name = include.name -%}
+{%- if dn_name contains " " -%}{{ dn_name }}{%- else -%}
+{%- assign dn_chars = dn_name | replace: "_", " " | split: "" -%}
+{%- assign dn_out = "" -%}
+{%- for c in dn_chars -%}
+  {%- assign dn_lower = c | downcase -%}
+  {%- assign dn_is_up = false -%}
+  {%- if c != dn_lower -%}{%- assign dn_is_up = true -%}{%- endif -%}
+  {%- if dn_is_up and forloop.index0 > 0 -%}
+    {%- assign dn_pi = forloop.index0 | minus: 1 -%}
+    {%- assign dn_prev = dn_chars[dn_pi] -%}
+    {%- assign dn_next = dn_chars[forloop.index] -%}
+    {%- assign dn_prev_low = dn_prev | downcase -%}
+    {%- assign dn_next_low = dn_next | downcase -%}
+    {%- assign dn_prev_up = dn_prev | upcase -%}
+    {%- assign dn_prev_is_lower = false -%}
+    {%- if dn_prev == dn_prev_low and dn_prev != dn_prev_up -%}{%- assign dn_prev_is_lower = true -%}{%- endif -%}
+    {%- assign dn_prev_is_upper = false -%}
+    {%- if dn_prev == dn_prev_up and dn_prev != dn_prev_low -%}{%- assign dn_prev_is_upper = true -%}{%- endif -%}
+    {%- assign dn_next_is_lower = false -%}
+    {%- assign dn_next_up = dn_next | upcase -%}
+    {%- if dn_next != "" and dn_next == dn_next_low and dn_next != dn_next_up -%}{%- assign dn_next_is_lower = true -%}{%- endif -%}
+    {%- if dn_prev_is_lower or dn_prev_is_upper and dn_next_is_lower -%}{%- assign dn_out = dn_out | append: " " -%}{%- endif -%}
+  {%- endif -%}
+  {%- assign dn_out = dn_out | append: c -%}
+{%- endfor -%}
+{{- dn_out -}}
+{%- endif -%}

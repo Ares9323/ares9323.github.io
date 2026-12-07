@@ -1,0 +1,43 @@
+---
+layout: vapor
+title: "Games & Awards"
+theme: main
+hero_title: "Ares9323"
+hero_sub: "Games & Awards"
+---
+
+<div class="page">
+        <h1 class="page-title">Games &amp; Awards</h1>
+        <p class="tagline">Games I made, games I worked on and awards I won.</p>
+
+{% assign groups = "worked|made|soon" | split: "|" %}
+{% assign titles = "Games I worked on|Games I made|Coming soon" | split: "|" %}
+{% assign ids = "games-worked-on|games-i-made|games-coming-soon" | split: "|" %}
+{% for g in groups %}
+{% assign items = site.data.games | where: "group", g %}
+        <section id="{{ ids[forloop.index0] }}">
+            <h2 class="rows-title">{{ titles[forloop.index0] }}</h2>
+            <div class="rows">
+            {% for x in items %}
+                <div class="row game-row">
+                    <div class="game-head">
+                        <span class="row-title">{{ x.name }}</span>
+                        {% if x.studio %}<span class="game-studio">{{ x.studio }}</span>{% endif %}
+                        {% if x.role %}<span class="game-role">{{ x.role }}</span>{% endif %}
+                    </div>
+                    {% if x.cover %}<img class="game-cover" src="{{ x.cover }}" alt="" loading="lazy">{% endif %}
+                    <div class="game-text">
+                        {% if x.duties %}<p class="game-duties">{{ x.duties }}</p>{% endif %}
+                        {% if x.desc %}<p>{{ x.desc }}</p>{% endif %}
+                        {% if x.award %}<p class="game-award">&#127942; {{ x.award }}</p>{% endif %}
+                    </div>
+                    <div class="row-links">
+                        {% if x.url %}{% assign c0 = x.url | slice: 0 %}<a class="btn" href="{{ x.url }}"{% unless c0 == "/" %} target="_blank" rel="noopener"{% endunless %}>{{ x.link | default: "Website" }}</a>{% endif %}
+                        {% if g == "soon" %}<span class="badge-soon">Coming soon</span>{% endif %}
+                    </div>
+                </div>
+            {% endfor %}
+            </div>
+        </section>
+{% endfor %}
+    </div>

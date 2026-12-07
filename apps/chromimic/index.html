@@ -1,0 +1,88 @@
+---
+layout: vapor
+theme: apps
+title: "Chromimic — Online party game"
+hero_title: "Chromimic"
+hero_sub: "An online party game of nerve, memory and misdirection."
+crumbs:
+  - name: "Home"
+    url: "/"
+  - name: "Apps"
+    url: "/apps/"
+  - name: "Chromimic"
+redirect_from: ["/chromimic/", "/chromimic/index.html", "/apps/chromimic/docs/"]
+---
+
+<article class="doc">
+<p class="wip-banner"><strong>In development.</strong> Chromimic is not out yet: what you see here
+    comes from a work in progress build, and the final look may change.</p>
+
+<h2>About</h2>
+<p>
+    Chromimic is an online multiplayer party game for PC. Matches are played by
+    small groups of players over a series of short rounds set in a stylized
+    dungeon, either privately with friends or publicly with other players.
+</p>
+<p>
+    It is built in Unreal Engine as a premium title, with a free demo planned
+    alongside it so you can play with friends who do not own the full game yet.
+</p>
+
+<h2>Screenshots</h2>
+{%- assign shots = site.static_files | where_exp: "file", "file.path contains '/chromimic/shots/'" | sort: "path" -%}
+{% if shots.size > 0 %}
+<div class="shots">
+    {% for shot in shots %}
+    <a class="shot" href="{{ shot.path }}" target="_blank" rel="noopener">
+        <img src="{{ shot.path }}" alt="Chromimic screenshot: {{ shot.basename | replace: '-', ' ' | replace: '_', ' ' }}" loading="lazy">
+    </a>
+    {% endfor %}
+</div>
+<p class="shots-note">Captured from a development build. Visuals are not final.</p>
+{% else %}
+<p class="shots-empty">Screenshots coming soon.</p>
+{% endif %}
+
+<h2>What to expect</h2>
+<ul>
+    <li>4 to 10 players online, in private lobbies with friends or public matches</li>
+    <li>Matches of 15 to 20 minutes, split into short rounds</li>
+    <li>Stylized low-poly dungeons to learn and outsmart</li>
+    <li>Online play signs you in with an Epic Games account, handled entirely by Epic</li>
+    <li>No ads and no tracking of any kind</li>
+</ul>
+
+<h2>Fact sheet</h2>
+<dl class="specs">
+    <dt>Genre</dt><dd>Online party game</dd>
+    <dt>Players</dt><dd>4 to 10</dd>
+    <dt>Platform</dt><dd>PC</dd>
+    <dt>Match length</dt><dd>15 to 20 minutes</dd>
+    <dt>Engine</dt><dd>Unreal Engine 5</dd>
+    <dt>Developer</dt><dd>Ares9323, AndreCartuner, RayMitsujy</dd>
+    <dt>Status</dt><dd>In development</dd>
+</dl>
+
+<h2>Credits</h2>
+<dl class="specs">
+    <dt>Programmer</dt><dd>Ares9323 (Marco Patrignani)</dd>
+    <dt>Programmer, UI/UX</dt><dd>AndreCartuner (Andrea Matta)</dd>
+    <dt>Game &amp; Level Designer</dt><dd>RayMitsujy (Luca Sorgiovanni)</dd>
+</dl>
+
+<p><a href="/apps/chromimic/changelog/">Changelog</a></p>
+
+<h2>Privacy</h2>
+<p>
+    Chromimic collects no data of any kind and the developer operates no servers.
+    Read the full <a href="/apps/chromimic/privacy/">Privacy Policy</a>.
+</p>
+
+<h2>Contact</h2>
+<p>
+    Press enquiries, questions and feedback are all welcome.
+</p>
+<p>
+    <a class="cta" href="mailto:{{ site.support_email }}?subject=Chromimic">Get in touch</a>
+</p>
+</article>

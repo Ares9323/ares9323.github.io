@@ -1,0 +1,24 @@
+{%- comment -%}
+The links of one product, shared by the category rows (cls="btn") and the header menu.
+Params: p (an entry of _data/<cat>.yml), cat (unreal, blender, apps, ...), cls (class of each link).
+Docs, Changelog and Privacy Policy show only when that page exists in the site.
+{%- endcomment -%}
+{%- assign pl_base = "/" | append: include.cat | append: "/" | append: include.p.slug | append: "/" -%}
+{%- unless include.p.no_pages -%}
+{%- unless include.p.no_docs -%}{%- assign pl_url = pl_base | append: "docs/" -%}{%- assign pl_hit = site.pages | where: "url", pl_url | first -%}{%- if pl_hit %}<a class="{{ include.cls }}" href="{{ pl_url }}">Docs</a>
+{% endif -%}{%- endunless -%}
+{%- assign pl_url = pl_base | append: "changelog/" -%}{%- assign pl_hit = site.pages | where: "url", pl_url | first -%}{%- if pl_hit %}<a class="{{ include.cls }}" href="{{ pl_url }}">Changelog</a>
+{% endif -%}
+{%- if include.cat == "apps" and include.p.privacy != false -%}{%- assign pl_url = pl_base | append: "privacy/" -%}{%- assign pl_hit = site.pages | where: "url", pl_url | first -%}{%- if pl_hit %}<a class="{{ include.cls }}" href="{{ pl_url }}">Privacy Policy</a>
+{% endif -%}{%- endif -%}
+{%- endunless -%}
+{%- if include.p.fab %}<a class="{{ include.cls }}" href="{{ include.p.fab }}">{{ include.p.fab_label | default: "Fab" }}</a>
+{% endif -%}
+{%- if include.p.superhive %}<a class="{{ include.cls }}" href="{{ include.p.superhive }}">SuperHive</a>
+{% endif -%}
+{%- if include.p.play %}<a class="{{ include.cls }}" href="{{ include.p.play }}">Google Play</a>
+{% endif -%}
+{%- if include.p.github %}<a class="{{ include.cls }}" href="{{ include.p.github }}">GitHub</a>
+{% endif -%}
+{%- if include.p.releases %}<a class="{{ include.cls }}" href="{{ include.p.releases }}">Releases</a>
+{% endif -%}

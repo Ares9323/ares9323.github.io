@@ -1,0 +1,58 @@
+# Games shown by games/index.html, one row each. group: worked (games I worked on), made (my own), soon (coming soon).
+# role and studio fill the first line; duties is what I did; award shows as a badge. cover: image shown above the text (webp, 460x215 like the Steam capsule or an itch.io cover, same ratio), optional: without it the row is text only.
+- name: "Hyperarousal"
+  group: worked
+  cover: /assets/vapor/games/hyperarousal.webp
+  role: "Lead Game Developer"
+  studio: "Aion Interactive"
+  desc: "An immersive psychological adventure that blurs the line between reality and memory."
+  url: https://www.aion-interactive.com/hyperarousal
+  link: "Website"
+- name: "TEOM: The Enemy of Mine"
+  group: worked
+  cover: /assets/vapor/games/teom.webp
+  role: "Game Programmer"
+  studio: "Voxel"
+  duties: "Steamworks pipeline, dialogue manager, enemy AI and pathfinding."
+  url: https://store.steampowered.com/app/964490/TEOM_The_Enemy_Of_Mine/
+  link: "Steam"
+- name: "Onytris"
+  group: worked
+  role: "Lead Programmer / Tech Artist"
+  studio: "Ray Games"
+  duties: "Procedural dungeon generation, Niagara VFX, build management."
+  url: https://www.onytris.com/
+  link: "Website"
+- name: "Sephirot VR"
+  group: worked
+  role: "Lead Programmer / Tech Artist"
+  studio: "Mav Reality"
+  duties: "VR gameplay and build for Meta Quest 2."
+  url: https://www.chrones.eu/sephirot-interactive-experience/
+  link: "Website"
+- name: "Melon Husk: Mission to Mars"
+  group: made
+  cover: /assets/vapor/games/melonhusk.webp
+  role: "Game jam entry"
+  studio: "Nervos BlockJam 2022"
+  desc: "Side-scroller."
+  award: "First prize, $15,000 in USDC"
+  url: https://ares9323.itch.io/melonhusk
+  link: "itch.io"
+- name: "Upside Drown"
+  group: made
+  cover: /assets/vapor/games/upsidedrown.webp
+  role: "Solo developer"
+  studio: "Epic MegaJam 2022"
+  desc: "Environmental puzzle game."
+  award: "\"Fully Kitted\" modifier, sponsored by Amazon AWS"
+  url: https://ares9323.itch.io/upsidedrown
+  link: "itch.io"
+- name: "Chromimic"
+  group: soon
+  desc: "An online party game of nerve, memory and misdirection."
+  url: /apps/chromimic/
+  link: "Page"
+- name: "H.O.W.L"
+  group: soon
+  desc: "A monster collector RPG. More details coming soon."

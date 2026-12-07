@@ -1,0 +1,28 @@
+# Signature cocktails, shown by bar/index.md.
+- slug: ares-margarita
+  name: "Ares's Margarita"
+  desc: "A twist on a classic Tommy's margarita with coconut syrup replacing the agave. The cucumber adds a refreshing touch to this tropical cocktail."
+  icon: /assets/vapor/props/bar/glass-tumbler.png
+  ingredients:
+    - "2 oz reposado tequila"
+    - "1 oz fresh lime juice"
+    - "½ oz coconut syrup"
+    - "4 cucumber slices"
+  tools: "Shaker, muddler, strainer"
+  glass: "Old Fashioned"
+  garnish: "1 long cucumber slice and optionally a salt rim"
+  method: "Muddle the cucumber slices in a shaker. Add tequila, lime juice and coconut syrup. Shake with ice, double strain into a rocks glass and garnish."
+- slug: may-day
+  name: "May Day"
+  desc: "\"May Day\" is the famous distress call used in aviation and maritime contexts. The name is a joke about an \"Aviation\" ending up \"On the Rocks\"."
+  icon: /assets/vapor/props/bar/glass-highball.png
+  ingredients:
+    - "1½ oz London dry gin"
+    - "¾ oz violet liqueur"
+    - "¾ oz maraschino liqueur"
+    - "½ oz fresh lemon juice"
+    - "Tonic water, to fill"
+  tools: "Bar spoon"
+  glass: "Highball"
+  garnish: "Lemon wheel and a sprig of fresh thyme"
+  method: "Fill a highball glass with ice. Add gin, violet liqueur, maraschino liqueur and lemon juice. Stir gently to combine. Top with tonic water and garnish with a lemon wheel and a sprig of fresh thyme."

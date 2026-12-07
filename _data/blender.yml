@@ -1,0 +1,23 @@
+- slug: 3DPrintSuite
+  name: "3D Print Suite"
+  icon: /assets/vapor/icons/3d-print-suite.webp
+  desc: "Prepare parts for FDM printing without leaving Blender."
+  coming_soon: true
+- slug: Blender2C2I
+  name: "Blender2C2I"
+  desc: "Open the most common file formats with Blender by default."
+  icon: /blender/Blender2C2I/icon.png
+  superhive: "https://superhivemarket.com/products/blender2c2i"
+# BlenderDeck will replace Blender2C2I once published: deprecate Blender2C2I then.
+- slug: BlenderDeck
+  name: "BlenderDeck"
+  desc: "Open any 3D file type in Blender with a double click, and run your own commands inside a running Blender from a key, a panel or a control surface."
+  icon: /assets/vapor/icons/blenderdeck.webp
+  no_pages: true
+  coming_soon: true
+- slug: UnrealSuite
+  name: "Unreal Suite"
+  icon: /assets/vapor/icons/unreal-suite.webp
+  desc: "Prepare models for export to Unreal Engine: correct material and texture naming, collisions and more."
+  no_pages: true
+  coming_soon: true

@@ -1,0 +1,38 @@
+{%- comment -%}
+One section of the header menu. Params: cat (folder and data file), label, all (text of the link to the index), items (site.data.<cat>).
+Published products only (no coming soon, no hidden). With none the section is a plain link.
+Desktop: the products open in a full width panel, each with its own links. Phone: the panel is an accordion with the names only.
+{%- endcomment -%}
+{%- assign ns_none = "" | split: "," -%}
+{%- assign ns_items = include.items | default: ns_none | where_exp: "p", "p.coming_soon != true" | where_exp: "p", "p.hidden != true" | sort: "name" -%}
+{%- assign ns_index = "/" | append: include.cat | append: "/" -%}
+<li class="nav-item{% if ns_items.size > 0 %} has-panel{% endif %}">
+  <a class="nav-top" href="{{ ns_index }}"{% if page.url contains ns_index %} aria-current="page"{% endif %}>{{ include.label }}</a>
+  {%- if ns_items.size > 0 %}
+  <button class="nav-expand" type="button" aria-expanded="false" aria-label="{{ include.label }}: show the list"><span aria-hidden="true"></span></button>
+  <div class="nav-panel">
+    <ul class="nav-products">
+      {%- for p in ns_items -%}
+      {%- if include.cat == "bar" -%}
+        {%- assign ns_url = ns_index | append: "#" | append: p.slug -%}
+      {%- else -%}
+        {%- assign ns_url = ns_index | append: p.slug | append: "/" -%}
+        {%- assign ns_hit = site.pages | where: "url", ns_url | first -%}
+        {%- unless ns_hit -%}{%- assign ns_url = ns_index -%}{%- endunless -%}
+      {%- endif %}
+      <li class="nav-product">
+        <a class="nav-product-name" href="{{ ns_url }}">{% if p.icon %}<img src="{{ p.icon }}" alt="" width="32" height="32" loading="lazy">{% else %}<span class="nav-letter" aria-hidden="true">{{ p.name | slice: 0 | upcase }}</span>{% endif %}<span>{{ p.name }}</span></a>
+        {%- unless include.cat == "bar" -%}
+        {%- capture ns_links %}{% include product-links.html p=p cat=include.cat cls="nav-sub" %}{% endcapture -%}
+        {%- assign ns_links = ns_links | strip -%}
+        {%- if ns_links != "" %}
+        <span class="nav-subs">{{ ns_links }}</span>
+        {%- endif -%}
+        {%- endunless %}
+      </li>
+      {%- endfor %}
+    </ul>
+    <a class="nav-all" href="{{ ns_index }}">{{ include.all }} &rarr;</a>
+  </div>
+  {%- endif %}
+</li>

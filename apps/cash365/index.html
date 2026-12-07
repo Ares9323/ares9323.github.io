@@ -1,0 +1,52 @@
+---
+layout: vapor
+theme: apps
+title: "Cash365"
+hero_title: "Cash365"
+hero_sub: "Personal expense tracking, synced to your own Google account."
+crumbs:
+  - name: "Home"
+    url: "/"
+  - name: "Apps"
+    url: "/apps/"
+  - name: "Cash365"
+redirect_from: ["/cash365/", "/cash365/index.html", "/apps/cash365/docs/"]
+---
+
+<article class="doc">
+<h2>About</h2>
+<p>
+    Cash365 is an Android app to track your personal income and expenses.
+    Your data can optionally be synced to your own Google account
+    (Google Sheets and Google Drive), so it stays under your control.
+</p>
+
+<h2>Features</h2>
+<ul>
+    <li>Record income and expenses with categories</li>
+    <li>Review balances and trends over time</li>
+    <li>Optional sync to your own Google Sheets and Drive</li>
+    <li>Works fully offline, without an account</li>
+</ul>
+
+<p>
+    <a class="cta" href="https://play.google.com/store/apps/details?id=com.ares9323.cash365" target="_blank" rel="noopener">Get it on Google Play</a>
+</p>
+
+{% include support.html app="Cash365" %}
+
+<p><a href="/apps/cash365/changelog/">Changelog</a></p>
+
+<h2>Privacy</h2>
+<p>
+    Cash365 only accesses files it creates in your Google Drive
+    and the spreadsheet it manages for you. Read the full
+    <a href="/apps/cash365/privacy/">Privacy Policy</a>.
+</p>
+
+<h2>Contact</h2>
+<p>
+    Questions or feedback? Email
+    <a href="mailto:{{ site.support_email }}">{{ site.support_email }}</a>.
+</p>
+</article>

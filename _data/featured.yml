@@ -1,0 +1,17 @@
+# Best sellers shown on the home page, in this order.
+# Blender2C2I becomes BlenderDeck: when it is published, replace the entry here.
+- name: TonemapperSwapper
+  kind: "Unreal Engine plugin"
+  desc: "Tonemapper replacement with support for the AgX and GT algorithms."
+  icon: /unreal/TonemapperSwapper/icon.png
+  url: /unreal/TonemapperSwapper/
+- name: SDL_EnhancedInput
+  kind: "Unreal Engine plugin"
+  desc: "Bridges SDL3 gamepad and joystick input into Enhanced Input: DualSense adaptive triggers, motion sensors, racing wheels and more."
+  icon: /unreal/SDL_EnhancedInput/icon.png
+  url: /unreal/SDL_EnhancedInput/
+- name: Blender2C2I
+  kind: "Blender add-on"
+  desc: "Open the most common file formats with Blender by default."
+  icon: /blender/Blender2C2I/icon.png
+  url: /blender/Blender2C2I/

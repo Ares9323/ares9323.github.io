@@ -1,0 +1,20 @@
+# D&D tools and adventures. No product pages yet (no_pages): rows show only the badge.
+- slug: MasterCaster
+  name: "MasterCaster"
+  desc: "A Dungeon Master companion app for D&D 5e with a combat tracker and saving throws, for Windows and Android."
+  icon: /assets/vapor/icons/mastercaster.webp
+  no_pages: true
+  coming_soon: true
+- slug: ObsidianCaster
+  name: "Obsidian Caster"
+  icon: /assets/vapor/icons/obsidian-caster.webp
+  desc: "An Obsidian plugin for D&D 5e: encounters, a homebrew compendium and a soundboard, with images and dice rolls cast to a player screen."
+  no_pages: true
+  coming_soon: true
+- slug: AstralReckoning
+  name: "Astral Reckoning in the Endless Sea"
+  icon: /assets/vapor/icons/astral-reckoning.webp
+  desc: "A homebrew D&D 5e (2024) adventure setting built around the 13 damage types, with a subclass for every class, spells, items and the Astral Sea."
+  kind: adventure
+  no_pages: true
+  coming_soon: true

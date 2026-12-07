@@ -1,0 +1,23 @@
+title: "Ares9323 — Marco Patrignani"
+lang: en
+
+# Custom domain served at root, so no baseurl.
+url: "https://ares9323.it"
+
+support_email: "support@ares9323.it"
+
+# Products are plain folders (unreal/<Plugin>/, blender/<Addon>/, apps/<App>/) with
+# index.md, docs/index.md and changelog/index.md. The category indexes read _data/products.yml.
+
+donate:
+  kofi: "https://ko-fi.com/ares9323"
+  paypal: "https://www.paypal.com/donate/?business=4LSNZBQEVWGE2&no_recurring=0&item_name=No+ads+on+my+projects%2C+I+hate+them.+A+donation+is+always+welcome+and+helps+keep+them+free.&currency_code=EUR"
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - README.md
+
+plugins:
+  - jekyll-redirect-from

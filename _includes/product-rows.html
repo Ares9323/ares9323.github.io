@@ -1,0 +1,13 @@
+<div class="rows">
+{% for p in include.items %}{% if p.hidden %}{% continue %}{% endif %}
+<div class="row prod">
+<span class="row-title">{% if p.keep_name %}{{ p.name }}{% else %}{% include display-name.html name=p.name %}{% endif %}</span>
+<div class="row-body">
+{% if p.icon %}<img class="row-icon" src="{{ p.icon }}" alt="" width="72" height="72" loading="lazy">{% else %}<span class="row-icon row-letter" aria-hidden="true">{{ p.name | slice: 0 | upcase }}</span>{% endif %}
+<p class="row-desc">{{ p.desc }}</p>
+</div>
+<div class="row-links">
+{% include product-links.html p=p cat=include.cat cls="btn" %}{% if p.coming_soon %}<span class="badge-soon">Coming soon</span>{% endif %}
+</div>
+</div>
+{% endfor %}</div>
