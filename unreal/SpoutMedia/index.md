@@ -3,13 +3,13 @@ layout: vapor
 title: "SpoutMedia"
 theme: unreal
 hero_title: SpoutMedia
-hero_sub: "Spout2 Media Sources and Media Outputs built on the native Media framework."
+hero_sub: "Send and receive live video in Unreal Engine with Spout2 on Windows and Syphon on macOS."
 crumbs:
   - {name: Home, url: /}
   - {name: Unreal, url: /unreal/}
   - {name: SpoutMedia}
 ---
-<p class="lead">Spout2 Media Sources and Media Outputs built on the native Media framework.</p>
+<p class="lead">Send and receive live video in Unreal Engine with Spout2 on Windows and Syphon on macOS.</p>
 
 <div class="product-links">
   <a class="btn" href="/unreal/SpoutMedia/docs/">Documentation</a>
