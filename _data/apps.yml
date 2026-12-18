@@ -14,13 +14,6 @@
   icon: /apps/burraco/icon.png
   platform: android
   coming_soon: true
-- slug: chromimic
-  name: "Chromimic"
-  icon: /assets/vapor/icons/chromimic.webp
-  desc: "An online party game of nerve, memory and misdirection."
-  platform: multi
-  coming_soon: true
-  hidden: true # listed under Games & Awards, Coming soon (its pages stay for the Play privacy link)
 # Windows software has no product pages yet (no_pages): rows show only the store or GitHub buttons.
 - slug: arestoys
   name: "AresToys"

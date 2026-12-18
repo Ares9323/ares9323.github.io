@@ -51,8 +51,8 @@
 - name: "Chromimic"
   group: soon
   desc: "An online party game of nerve, memory and misdirection."
-  url: /apps/chromimic/
-  link: "Page"
+  url: https://aragames.it/chromimic/
+  link: "ARA Games"
 - name: "H.O.W.L"
   group: soon
   desc: "A monster collector RPG. More details coming soon."
